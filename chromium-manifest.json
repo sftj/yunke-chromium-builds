@@ -1,6 +1,14 @@
 {
   "builds": [
     {
+      "version": "158.0.8127.88",
+      "platform": "win32",
+      "url": "https://github.com/sftj/yunke-chromium-builds/releases/download/158.0.8127.88/158.0.8127.88.zip",
+      "sha256": "8593aeefa865083f514274c7667c5dce5bad06bc7426acd6470a90b226f1ab8d",
+      "size": 219410703,
+      "name": "Yunke Chromium 158.0.8127.88 (Windows x64)"
+    },
+    {
       "version": "157.0.8103.80",
       "platform": "win32",
       "url": "https://github.com/sftj/yunke-chromium-builds/releases/download/157.0.8103.80/157.0.8103.80-win-x64.zip",
