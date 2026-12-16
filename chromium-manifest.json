@@ -9,6 +9,14 @@
       "name": "Yunke Chromium 159.0.8154.58 (Windows x64)"
     },
     {
+      "version": "159.0.8154.58",
+      "platform": "linux",
+      "url": "https://github.com/sftj/yunke-chromium-builds/releases/download/159.0.8154.58/yunke-chromium-linux-159.0.8154.58.zip",
+      "sha256": "9971f766cc526571b8cbce5f77ce175fa2236209833957d1de36592725d90202",
+      "size": 274930681,
+      "name": "Yunke Chromium 159.0.8154.58 (Linux x64)"
+    },
+    {
       "version": "158.0.8127.88",
       "platform": "win32",
       "url": "https://github.com/sftj/yunke-chromium-builds/releases/download/158.0.8127.88/158.0.8127.88.zip",
